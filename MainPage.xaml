@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ZhestkiyDatabase.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Spacing="25"
+            Padding="30,0"
+            VerticalOptions="Center">
+
+            <HorizontalStackLayout
+                HorizontalOptions="Center">
+                <Label
+                    Text="Имя"
+                    VerticalOptions="Center"></Label>
+                
+                <Entry
+                    x:Name="nameEntry"
+                    Placeholder="Введите имя..."
+                    WidthRequest="300"></Entry>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout
+                HorizontalOptions="Center">
+                <Label
+                    Text="Email"
+                    VerticalOptions="Center"></Label>
+
+                <Entry
+                    x:Name="emailEntry"
+                    Placeholder="Введите почту..."
+                    WidthRequest="300"></Entry>
+            </HorizontalStackLayout>
+
+            <Button
+                Clicked="Button_Clicked"
+                Text="Добавить"></Button>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

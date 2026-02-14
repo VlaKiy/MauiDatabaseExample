@@ -1,0 +1,1 @@
+C:\Users\msz87\source\repos\ZhestkiyDatabase\ZhestkiyDatabase.csproj;x64
